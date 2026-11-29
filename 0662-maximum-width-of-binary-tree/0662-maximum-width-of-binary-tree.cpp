@@ -13,27 +13,27 @@ class Solution {
 public:
     int widthOfBinaryTree(TreeNode* root) {
         queue<pair<TreeNode*,int>>q;
-        q.push({root,0});
+        if(root) q.push({root,0});
         int ans=0;
 
         while(!q.empty()){
+            int minInd=q.front().second;
             int size=q.size();
-            int first,last;
-            int mini=q.front().second;
-
+            int start;
+            int last;
             for(int i=0;i<size;i++){
-                auto [node,index]= q.front();
+                auto p= q.front();
+                TreeNode*node=p.first;
+                long ind = p.second;
+                ind=ind-minInd;
                 q.pop();
+                if(i==0) start=ind;
+                if(i==size-1) last=ind;
 
-                long normIndex=index-mini;
-
-                if(i==0) first= normIndex;
-                if(i==size-1) last=normIndex;
-
-                if(node->left) q.push({node->left,2*normIndex+1});
-                if(node->right) q.push({node->right,2*normIndex+2});
+                if(node->left) q.push({node->left,2*ind+1});
+                if(node->right) q.push({node->right,2*ind+2});
             }
-            ans=max(ans,last-first+1);
+            ans = max(ans,last-start+1);
         }
         return ans;
     }
