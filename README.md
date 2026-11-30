@@ -205,6 +205,7 @@
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 ## Breadth-First Search
@@ -219,6 +220,7 @@
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 ## Counting
@@ -248,10 +250,19 @@
 | ------- | ------- |
 | [0079-word-search](https://github.com/Archit-29/DSA_Questions/tree/main/0079-word-search/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/Archit-29/DSA_Questions/tree/main/0079-word-search/) | Medium |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## Lowest Common Ancestor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
