@@ -6,40 +6,30 @@
  *     TreeNode *right;
  *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
  *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left),
- * right(right) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
 class Solution {
 public:
-    TreeNode* helper(vector<int>& preorder, int preStart, int preEnd,
-                     vector<int>& inorder, int inStart, int inEnd,
-                     unordered_map<int, int>&inMap) {
+    TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
+        unordered_map<int,int>mp;
 
-        if (preStart > preEnd || inStart > inEnd)
-            return NULL;
+        for(int i=0;i<inorder.size();i++) mp[inorder[i]]=i;
 
-        TreeNode* node = new TreeNode(preorder[preStart]);
-        int inRoot = inMap[node->val];
-        int numsLeft = inRoot - inStart;
-
-        node->left = helper(preorder, preStart + 1, preStart + numsLeft,
-                            inorder, inStart, inRoot - 1, inMap);
-        node->right = helper(preorder, preStart + numsLeft + 1, preEnd, inorder,
-                             inRoot + 1, inEnd, inMap);
-
-        return node;
+        return helper(0,inorder.size()-1,inorder,0,preorder.size()-1,preorder,mp);
     }
 
-    TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
+    TreeNode* helper(int inStart,int inEnd, vector<int>&inorder, int preStart, int preEnd,      vector<int>&preOrder, unordered_map<int,int>&mp){
 
-        unordered_map<int, int> inMap;
+        if(inStart>inEnd || preStart>preEnd) return NULL;
 
-        for (int i = 0; i < inorder.size(); i++) {
-            inMap[inorder[i]] = i;
-        }
+        TreeNode*root= new TreeNode(preOrder[preStart]);
+        int indRoot= mp[preOrder[preStart]];
+        int leftSize= indRoot-inStart;
 
-        return helper(preorder, 0, preorder.size() - 1, inorder, 0,
-                      inorder.size() - 1, inMap);
+ root->left=helper(inStart,indRoot-1,inorder,preStart+1,preStart+leftSize,preOrder,mp);
+        root->right=helper(indRoot+1,inEnd,inorder,preStart+leftSize+1,preEnd,preOrder,mp);
+
+        return root;
     }
 };
