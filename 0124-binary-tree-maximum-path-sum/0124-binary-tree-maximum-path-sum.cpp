@@ -10,22 +10,22 @@
  * };
  */
 class Solution {
-private:
-    int helper(TreeNode*node,int &ans){
-        if(node==NULL){
-            return 0;
-        }
-        int left= max(0,helper(node->left,ans));
-        int right= max(0,helper(node->right,ans));
-
-        ans=max(ans,node->val+left+right);
-
-        return node->val+max(left,right);   
-    }
 public:
     int maxPathSum(TreeNode* root) {
         int ans=INT_MIN;
         helper(root,ans);
         return ans;
+    }
+
+    int helper(TreeNode*node,int&ans){
+
+        if(node==NULL) return 0;
+
+        int lh=max(0,helper(node->left,ans));
+        int rh=max(0,helper(node->right,ans));
+
+        ans=max(ans,lh+rh+node->val);
+
+        return node->val+max(lh,rh);
     }
 };
