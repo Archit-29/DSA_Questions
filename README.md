@@ -122,6 +122,7 @@
 | [0042-trapping-rain-water](https://github.com/Archit-29/DSA_Questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Archit-29/DSA_Questions/tree/main/0053-maximum-subarray/) | Medium |
 | [0062-unique-paths](https://github.com/Archit-29/DSA_Questions/tree/main/0062-unique-paths/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Archit-29/DSA_Questions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/Archit-29/DSA_Questions/tree/main/0131-palindrome-partitioning/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -208,6 +209,7 @@
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Archit-29/DSA_Questions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
@@ -224,6 +226,7 @@
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Archit-29/DSA_Questions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
@@ -254,6 +257,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/Archit-29/DSA_Questions/tree/main/0079-word-search/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Archit-29/DSA_Questions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
@@ -270,4 +274,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Archit-29/DSA_Questions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 <!---LeetCode Topics End-->
