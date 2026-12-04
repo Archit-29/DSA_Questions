@@ -11,20 +11,21 @@
  */
 class Solution {
 public:
-
-    TreeNode* helper(int&index, int UpperBound, vector<int>&preorder){
-        if(index==preorder.size() || preorder[index]>UpperBound) return NULL;
-
-        TreeNode* node= new TreeNode(preorder[index]);
-        index++;
-        node->left=helper(index,node->val,preorder);
-        node->right=helper(index,UpperBound,preorder);
-
-        return node;
-    }
-
     TreeNode* bstFromPreorder(vector<int>& preorder) {
         int index=0;
         return helper(index,INT_MAX,preorder);
+    }
+
+    TreeNode* helper(int& index,int ub,vector<int>&preorder){
+        if(index==preorder.size()) return NULL;
+
+        if(preorder[index] >= ub) return NULL;
+
+        TreeNode*root=new TreeNode(preorder[index]);
+        index++;
+        root->left=helper(index,root->val,preorder);
+        root->right=helper(index,ub,preorder);
+
+        return root;
     }
 };
