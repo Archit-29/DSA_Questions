@@ -27,6 +27,7 @@
 | [0283-move-zeroes](https://github.com/Archit-29/DSA_Questions/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Archit-29/DSA_Questions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Archit-29/DSA_Questions/tree/main/0496-next-greater-element-i/) | Easy |
+| [0542-01-matrix](https://github.com/Archit-29/DSA_Questions/tree/main/0542-01-matrix/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Archit-29/DSA_Questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0733-flood-fill](https://github.com/Archit-29/DSA_Questions/tree/main/0733-flood-fill/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/Archit-29/DSA_Questions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -130,6 +131,7 @@
 | [0062-unique-paths](https://github.com/Archit-29/DSA_Questions/tree/main/0062-unique-paths/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Archit-29/DSA_Questions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/Archit-29/DSA_Questions/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0542-01-matrix](https://github.com/Archit-29/DSA_Questions/tree/main/0542-01-matrix/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -234,6 +236,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
+| [0542-01-matrix](https://github.com/Archit-29/DSA_Questions/tree/main/0542-01-matrix/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Archit-29/DSA_Questions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0733-flood-fill](https://github.com/Archit-29/DSA_Questions/tree/main/0733-flood-fill/) | Easy |
@@ -295,6 +298,7 @@
 | ------- | ------- |
 | [0079-word-search](https://github.com/Archit-29/DSA_Questions/tree/main/0079-word-search/) | Medium |
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
+| [0542-01-matrix](https://github.com/Archit-29/DSA_Questions/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/Archit-29/DSA_Questions/tree/main/0733-flood-fill/) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
