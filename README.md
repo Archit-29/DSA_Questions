@@ -21,6 +21,7 @@
 | [0090-subsets-ii](https://github.com/Archit-29/DSA_Questions/tree/main/0090-subsets-ii/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/Archit-29/DSA_Questions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0130-surrounded-regions](https://github.com/Archit-29/DSA_Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0169-majority-element](https://github.com/Archit-29/DSA_Questions/tree/main/0169-majority-element/) | Easy |
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0229-majority-element-ii](https://github.com/Archit-29/DSA_Questions/tree/main/0229-majority-element-ii/) | Medium |
@@ -93,6 +94,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Archit-29/DSA_Questions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0130-surrounded-regions](https://github.com/Archit-29/DSA_Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -234,6 +236,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0130-surrounded-regions](https://github.com/Archit-29/DSA_Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/Archit-29/DSA_Questions/tree/main/0542-01-matrix/) | Medium |
@@ -286,6 +289,7 @@
 | [0098-validate-binary-search-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Archit-29/DSA_Questions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0130-surrounded-regions](https://github.com/Archit-29/DSA_Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Archit-29/DSA_Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
@@ -297,6 +301,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/Archit-29/DSA_Questions/tree/main/0079-word-search/) | Medium |
+| [0130-surrounded-regions](https://github.com/Archit-29/DSA_Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/Archit-29/DSA_Questions/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/Archit-29/DSA_Questions/tree/main/0733-flood-fill/) | Easy |
