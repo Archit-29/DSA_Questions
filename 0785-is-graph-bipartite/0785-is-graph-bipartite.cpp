@@ -1,27 +1,27 @@
 class Solution {
+public:
+    bool isBipartite(vector<vector<int>>& graph) {
+        vector<int>vis(graph.size(),-1);
 
-private:
-    bool dfs(int node,int val, vector<int>&color, vector<vector<int>>&graph){
-        color[node]=val;
-        for(auto it:graph[node]){
-            if(color[it]==-1){
-                if(dfs(it,!val,color,graph)==false) return false;
+        for(int i=0;i<graph.size();i++){
+            if(vis[i]==-1){
+                if(dfs(i,0,vis,graph)==false) return false;
             }
-            else if(color[it]==color[node]) return false;
         }
         return true;
     }
 
-public:
-    bool isBipartite(vector<vector<int>>& graph) {
-        int V=graph.size();
-        vector<int>color(V,-1);
-        for(int i=0;i<V;i++){
-            if(color[i]==-1){
-                if(dfs(i,0,color,graph)==false) return false;
+    bool dfs(int node,int color, vector<int>&vis,vector<vector<int>>&graph){
+
+        vis[node]=color;
+
+        for(auto it:graph[node]){
+            if(vis[it]==-1){
+                if(dfs(it,!color,vis,graph)==false) return false;
             }
-           
+            else if(vis[it]==vis[node]) return false;
         }
+
         return true;
     }
 };
