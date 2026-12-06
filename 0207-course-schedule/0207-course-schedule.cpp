@@ -2,34 +2,33 @@ class Solution {
 public:
     bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
         vector<vector<int>>adj(numCourses);
-        vector<int>indegree(numCourses);
-        int count=0;
-        queue<int>q;
+        vector<int>vis(numCourses,0);
+        vector<int>dfsvis(numCourses,0);
 
         for(auto it:prerequisites){
             adj[it[1]].push_back(it[0]);
         }
 
-         for(int i=0;i<numCourses;i++){
-            for(auto it:adj[i]){
-                indegree[it]++;
-            }
-        }
-
         for(int i=0;i<numCourses;i++){
-            if(indegree[i]==0) q.push(i);
-        }
-
-        while(!q.empty()){
-            int node=q.front();
-            q.pop();    
-            count++;
-            for(auto it:adj[node]){
-                indegree[it]--;
-                if(indegree[it]==0) q.push(it);
+            if(vis[i]!=1){
+                if(isCycle(i,vis,dfsvis,adj)==true) return false;
             }
         }
         
-        return (count==numCourses);
+        return true;
+    }
+
+    bool isCycle(int node, vector<int>&vis,vector<int>&dfsvis,vector<vector<int>>&adj){
+        vis[node]=1;
+        dfsvis[node]=1;
+
+        for(auto it : adj[node]){
+            if(vis[it]!=1){
+                if(isCycle(it,vis,dfsvis,adj)==true) return true;
+            }
+            else if(dfsvis[it]==1) return true;
+        }
+        dfsvis[node]=0;
+        return false;
     }
 };
