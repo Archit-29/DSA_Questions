@@ -37,6 +37,7 @@
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Archit-29/DSA_Questions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Archit-29/DSA_Questions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Archit-29/DSA_Questions/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/Archit-29/DSA_Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Archit-29/DSA_Questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -97,6 +98,7 @@
 | [0130-surrounded-regions](https://github.com/Archit-29/DSA_Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Archit-29/DSA_Questions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/Archit-29/DSA_Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -157,6 +159,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/Archit-29/DSA_Questions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/Archit-29/DSA_Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -248,6 +251,7 @@
 | [0733-flood-fill](https://github.com/Archit-29/DSA_Questions/tree/main/0733-flood-fill/) | Easy |
 | [0785-is-graph-bipartite](https://github.com/Archit-29/DSA_Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/Archit-29/DSA_Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -304,6 +308,7 @@
 | [0733-flood-fill](https://github.com/Archit-29/DSA_Questions/tree/main/0733-flood-fill/) | Easy |
 | [0785-is-graph-bipartite](https://github.com/Archit-29/DSA_Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Archit-29/DSA_Questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [1631-path-with-minimum-effort](https://github.com/Archit-29/DSA_Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -312,6 +317,7 @@
 | [0200-number-of-islands](https://github.com/Archit-29/DSA_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/Archit-29/DSA_Questions/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/Archit-29/DSA_Questions/tree/main/0733-flood-fill/) | Easy |
+| [1631-path-with-minimum-effort](https://github.com/Archit-29/DSA_Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -356,4 +362,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Archit-29/DSA_Questions/tree/main/0207-course-schedule/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1631-path-with-minimum-effort](https://github.com/Archit-29/DSA_Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1631-path-with-minimum-effort](https://github.com/Archit-29/DSA_Questions/tree/main/1631-path-with-minimum-effort/) | Medium |
 <!---LeetCode Topics End-->
